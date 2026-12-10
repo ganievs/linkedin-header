@@ -1,0 +1,25 @@
+Technology,Original SVG,Selected variant,Official source URL
+Backstage,svg/backstage.svg,Horizontal color logo,https://raw.githubusercontent.com/cncf/artwork/main/projects/backstage/horizontal/color/backstage-horizontal-color.svg
+Temporal,svg/temporal.svg,Black horizontal logo,https://images.ctfassets.net/0uuz8ydxyd9p/4YGUnEoCaH9SyoUDhlJkau/e1600205d17eeee3033d926ef06664a9/Temporal_LogoLockup_Horizontal_dark_1.svg
+Terraform,svg/terraform.svg,HashiCorp product logo,https://www.datocms-assets.com/2885/1731373310-terraform_white.svg
+Kubernetes,svg/kubernetes.svg,Color wheel mark,https://raw.githubusercontent.com/cncf/artwork/main/projects/kubernetes/icon/color/kubernetes-icon-color.svg
+Helm,svg/helm.svg,Project icon,https://raw.githubusercontent.com/cncf/artwork/main/projects/helm/icon/color/helm-icon-color.svg
+Istio,svg/istio.svg,Stacked color logo,https://raw.githubusercontent.com/cncf/artwork/main/projects/istio/stacked/color/istio-stacked-color.svg
+Amazon Web Services,svg/aws.svg,Black AWS logo,https://raw.githubusercontent.com/aws/aws-toolkit-vscode/master/packages/core/resources/aws-logo.svg
+Google Cloud,svg/google.svg,Full-color horizontal logo,https://www.gstatic.com/cgc/google-cloud-logo-fullcolor.svg
+Microsoft Azure,svg/azure.svg,Blue gradient Azure mark,https://learn.microsoft.com/en-us/media/logos/logo_azure.svg
+OpenTelemetry,svg/opentelemetry.svg,Horizontal color logo,https://raw.githubusercontent.com/cncf/artwork/main/projects/opentelemetry/horizontal/color/opentelemetry-horizontal-color.svg
+Prometheus,svg/prometheus.svg,Flame icon,https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg
+Grafana,svg/grafana.svg,Swirl icon,https://raw.githubusercontent.com/grafana/grafana/main/public/img/grafana_icon.svg
+Langfuse,svg/langfuse.svg,Color icon,https://langfuse.com/brand-assets/icon/color/langfuse-icon.svg
+LangChain,svg/langchain.svg,Open-source framework logo,https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a994264a64b3afcdd880f66_LangChain_OSS%20Lockup_light%201.svg
+LangGraph,svg/langgraph.svg,Open-source framework logo,https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a994264a64b3afcdd880f6b_LangGraph_OSS%20Lockup_light%201.svg
+Argo CD,svg/argo.svg,Shared Argo project mark,https://raw.githubusercontent.com/cncf/artwork/main/projects/argo/icon/color/argo-icon-color.svg
+GitLab CI/CD,svg/gitlab.svg,Shared GitLab brand mark,https://about.gitlab.com/images/press/gitlab-logo-500-rgb.svg
+ClickHouse,svg/clickhouse.svg,Horizontal color logo,https://raw.githubusercontent.com/ClickHouse/clickhouse-docs/main/static/images/clickhouse.svg
+PostgreSQL,svg/postgresql.svg,Three-color elephant,https://wiki.postgresql.org/images/a/a4/PostgreSQL_logo.3colors.svg
+Keycloak,svg/keycloak.svg,Horizontal color logo,https://raw.githubusercontent.com/cncf/artwork/main/projects/keycloak/horizontal/color/keycloak-horizontal-color.svg
+Python,svg/python.svg,Horizontal color logo,https://www.python.org/static/community_logos/python-logo-generic.svg
+Go,svg/go.svg,Blue wordmark,https://go.dev/blog/go-brand/Go-Logo/SVG/Go-Logo_Blue.svg
+TypeScript,svg/typescript.svg,Square TS mark,https://www.typescriptlang.org/branding/ts-logo-512.svg
+React,svg/react.svg,Atom for light backgrounds,https://react.dev/images/brand/logo_light.svg
