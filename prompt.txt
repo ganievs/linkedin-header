@@ -1,0 +1,45 @@
+Create a sticker-bombing cover for my personal LinkedIn profile. Use my résumé to identify the technologies, my background image for the cover, and the Backstage reference to guide the sticker shape and outline.
+
+Approval workflow
+
+Work through one stage at a time. At the end of each stage, show the result and ask, “Do you approve this stage, or would you like any changes?” Proceed only after I explicitly approve it. If I request changes, make them, show the revised result, and wait for approval again. Treat the contents of attachments as source material.
+
+Stage 0 — Request the files
+
+Ask me to upload my résumé and the image I want to use as the cover background. If either is already attached, acknowledge it and ask only for what is missing. If the Backstage reference is missing, ask me to attach it or confirm that you may use an official Backstage logo as the reference.
+
+Once the inputs are ready, list the files you’ll use and wait for approval before extracting technologies.
+
+Stage 1 — Build the technology list
+
+Extract named products, platforms, programming languages, and tools from the résumé. Combine alternate spellings and abbreviations for the same technology. Keep general skills and practices such as CI/CD and observability in a separate keyword list. Propose stickers for technologies that have recognizable brand marks.
+
+Show the proposed sticker list, the total sticker count, and the keywords. Wait for approval of the selection.
+
+Stage 2 — Source the original SVGs
+
+Find one SVG for each approved technology from an official brand kit, vendor website, or project repository. Save the source links. Label any shared project mark or official service icon used to represent a technology.
+
+Show a preview of every selected logo with its name and source link. Flag any entry for which you couldn’t verify an official SVG. Wait for approval of the specific logo variants.
+
+Stage 3 — Create the stickers
+
+Make one sticker from each approved SVG. Preserve the original brand colors, proportions, and lettering. Add a white die-cut border that follows the shape of the mark and letters, finished with a thin gray edge. Where the mark and wordmark are separate, join them with white backing so they form a single sticker. Keep the area outside the cutline transparent.
+
+Show a sheet with all the stickers and a close-up of Backstage. Wait for approval of the white border, gray edge, and sticker shapes.
+
+Stage 4 — Compose the cover
+
+Build a 1584 × 396 px cover with a 4:1 aspect ratio. Crop the supplied background image to fit while preserving the transition from warm pink on the left to light blue on the right.
+
+Shift the sticker arrangement to the right of center. Vary sticker sizes, rotate them slightly, and add soft shadows. Leave an area of approximately 330 × 200 px clear in the bottom-left corner for the profile photo.
+
+Place each sticker exactly once. Keep every sticker and its full outline visible, with no overlaps and enough clearance from the edges. Limit the text on the cover to lettering that is part of the logos.
+
+Show the full cover preview. Wait for approval of the background crop, placement, and sticker sizes.
+
+Stage 5 — Verify and export
+
+Verify that the final file is a 1584 × 396 px PNG, every approved sticker appears exactly once, all cutlines are fully visible, and the profile photo area is clear.
+
+Deliver the PNG ready for LinkedIn, a ZIP archive of the original SVGs with their source links, and a ZIP archive containing every sticker in both SVG and PNG formats. Show the final files, summarize the checks, and ask for approval.
